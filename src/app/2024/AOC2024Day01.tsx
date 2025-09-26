@@ -6,7 +6,7 @@ import { useAdventOfCodeData } from '@/app/hooks/useAdventOfCodeData';
 //   groupByColumns,
 //   getSimilarityScore,
 // } from '@/app/util/aoc-functions';
-// import { DayWrapper } from '@/ui/aoc-components/DayWrapper';
+import { DayWrapper } from '../components/DayWrapper';
 
 // https://adventofcode.com/2024/day/1
 function AOC2024Day01 () {
@@ -46,7 +46,21 @@ function AOC2024Day01 () {
   });
 
   return (
-      <div>Day 1 Answer: {diff}</div>
+      // <div>Day 1 Answer: {diff}</div>
+       <DayWrapper day={1} year={2024}>
+        <div>
+          <section className="mb-2">
+            <h3 className="text-xl">Part 1</h3>
+            <p>Differences between columns: <span className="text-yellow-300">{diff}</span></p>
+          </section>
+          <section className="mb-2">
+            <h3 className="text-xl">Part 2</h3>
+            <p>
+              {/* Similarity scores: {similarityScore1}, {similarityScore2} */}
+            </p>
+          </section>
+        </div>
+      </DayWrapper>
     );
 }
 
